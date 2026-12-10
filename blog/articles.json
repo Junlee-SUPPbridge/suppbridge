@@ -1,5 +1,30 @@
 [
   {
+    "slug": "bitter-orange-extract-eu-compliance",
+    "url": "/blog/bitter-orange-extract-eu-compliance.html",
+    "title": "Bitter Orange Extract (Citrus aurantium): Research, Synephrine Safety, and EU Compliance for Supplement Brands",
+    "description": "Bitter orange extract (Citrus aurantium) and its primary compound synephrine: what clinical evidence shows, safety considerations, and how EU regulations affect supplement branding and claims.",
+    "date": "2026-12-09",
+    "minutes": 5,
+    "cluster": "ingredient",
+    "secondary_clusters": [
+      "consulting"
+    ],
+    "pillar": "/ingredient-sourcing/",
+    "commercial_intent": "medium",
+    "search_intent": [
+      "informational",
+      "commercial"
+    ],
+    "entities": [
+      "botanical extract",
+      "ingredient sourcing",
+      "novel food",
+      "EFSA"
+    ],
+    "featured": false
+  },
+  {
     "slug": "how-to-compare-ingredient-specifications",
     "url": "/blog/how-to-compare-ingredient-specifications.html",
     "title": "How to Compare Ingredient Specifications",
@@ -141,31 +166,6 @@
       "due diligence",
       "trading company",
       "ingredient supplier"
-    ],
-    "featured": false
-  },
-  {
-    "slug": "bitter-orange-extract-eu-compliance",
-    "url": "/blog/bitter-orange-extract-eu-compliance.html",
-    "title": "Bitter Orange Extract (Citrus aurantium) — What the Research Actually Says, and How to Stay Compliant in the EU",
-    "description": "Bitter orange extract is widely used in weight management supplements, but the clinical evidence is mixed and EU regulations are fragmented. A practical guide for brands navigating efficacy claims, safety, and compliance.",
-    "date": "2026-06-10",
-    "minutes": 10,
-    "cluster": "ingredient",
-    "secondary_clusters": [
-      "consulting"
-    ],
-    "pillar": "/ingredient-sourcing/",
-    "commercial_intent": "medium",
-    "search_intent": [
-      "informational",
-      "commercial"
-    ],
-    "entities": [
-      "botanical extract",
-      "ingredient sourcing",
-      "novel food",
-      "EFSA"
     ],
     "featured": false
   },
