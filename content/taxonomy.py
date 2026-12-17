@@ -414,6 +414,11 @@ DEFAULT_SEARCH_INTENT = {
 VALID_SEARCH_INTENT = {"informational", "commercial", "transactional", "navigational"}
 
 ARTICLE_META = {
+    "ingredient-specifications": {
+        "cluster": "ingredient",
+        "commercial_intent": "medium",
+        "entities": ["Ingredient specifications"],
+    },
     "how-to-develop-a-supplement-product-in-china": {
         "cluster": "product",
         "commercial_intent": "high",

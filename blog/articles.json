@@ -1,5 +1,25 @@
 [
   {
+    "slug": "ingredient-specifications",
+    "url": "/blog/ingredient-specifications.html",
+    "title": "Ingredient Specifications for Supplement Brands Sourcing in China",
+    "description": "What an ingredient specification should cover, how it differs from a COA, and how to use it when sourcing supplement ingredients from China.",
+    "date": "2026-12-17",
+    "minutes": 6,
+    "cluster": "ingredient",
+    "secondary_clusters": [],
+    "pillar": "/ingredient-sourcing/",
+    "commercial_intent": "medium",
+    "search_intent": [
+      "informational",
+      "commercial"
+    ],
+    "entities": [
+      "Ingredient specifications"
+    ],
+    "featured": false
+  },
+  {
     "slug": "bitter-orange-extract-eu-compliance",
     "url": "/blog/bitter-orange-extract-eu-compliance.html",
     "title": "Bitter Orange Extract (Citrus aurantium): Research, Synephrine Safety, and EU Compliance for Supplement Brands",

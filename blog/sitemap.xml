@@ -4,7 +4,13 @@
     <loc>https://suppbridge.com/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://suppbridge.com/blog/ingredient-specifications.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://suppbridge.com/blog/bitter-orange-extract-eu-compliance.html</loc>
