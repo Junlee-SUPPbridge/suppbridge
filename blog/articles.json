@@ -20,6 +20,26 @@
     "featured": false
   },
   {
+    "slug": "product-development-china",
+    "url": "/blog/product-development-china.html",
+    "title": "Product Development in China: A Buyer's Guide for Supplement Brands",
+    "description": "What supplement product development in China actually involves, from concept and formulation to regulatory alignment, IP ownership, and commercial scale-up.",
+    "date": "2026-12-15",
+    "minutes": 4,
+    "cluster": "product",
+    "secondary_clusters": [],
+    "pillar": "/product-development/",
+    "commercial_intent": "medium",
+    "search_intent": [
+      "informational",
+      "commercial"
+    ],
+    "entities": [
+      "Product development China"
+    ],
+    "featured": false
+  },
+  {
     "slug": "bitter-orange-extract-eu-compliance",
     "url": "/blog/bitter-orange-extract-eu-compliance.html",
     "title": "Bitter Orange Extract (Citrus aurantium): Research, Synephrine Safety, and EU Compliance for Supplement Brands",
